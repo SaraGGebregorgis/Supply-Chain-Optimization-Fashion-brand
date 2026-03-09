@@ -1,6 +1,7 @@
 # Supply Chain Optimization Dashboard (Excel)
 
-![Supply Chain Dashboard](dashboard.png)
+<img width="1615" height="637" alt="image" src="https://github.com/user-attachments/assets/c594cfc9-5475-4b11-8551-db580271ae12" />
+
 
 ## Project Overview
 This project analyzes supply chain operations to identify inefficiencies in inventory management, supplier performance, transportation routes, and product profitability.
@@ -70,14 +71,6 @@ Filters allow dynamic analysis by:
 - Transportation routes vary significantly in shipping cost efficiency.
 - Some SKUs show higher defect rates, indicating potential supplier quality issues.
 - Several products are at risk of stockouts due to high demand and low availability.
-
----
-
-## Files in This Project
-
-- `Supply_Chain_Dashboard.xlsx` → Interactive Excel dashboard
-- `dataset.csv` → Raw dataset used for analysis
-- `dashboard.png` → Dashboard preview image
 
 ---
 
